@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch HelloWorldMcp (HTTP)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/HelloWorldMcp/bin/Debug/net8.0/HelloWorldMcp.dll",
+      "cwd": "${workspaceFolder}/HelloWorldMcp",
+      "env": {
+        "MCP_TRANSPORT": "http",
+        "ASPNETCORE_URLS": "http://127.0.0.1:5199",
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Attach to HelloWorldMcp (pick process)",
+      "type": "coreclr",
+      "request": "attach",
+      "processId": "${command:pickProcess}",
+      "justMyCode": true
+    },
+    {
+      "name": "Attach to HelloWorldMcp (automatic)",
+      "type": "coreclr",
+      "request": "attach",
+      "processName": "HelloWorldMcp",
+      "justMyCode": true
+    }
+  ]
+}
