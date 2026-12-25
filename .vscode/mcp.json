@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "helloworld-mcp": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "${workspaceFolder}/HelloWorldMcp/HelloWorldMcp.csproj"
+      ]
+    }
+  }
+}
